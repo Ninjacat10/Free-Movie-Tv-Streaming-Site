@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamVerse | Free Movie & TV Streaming</title>
+    <meta name="description" content="Watch your favorite movies and TV shows for free in HD quality.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-play"></i> Stream<span>Verse</span>
+        </div>
+        <div class="search-container">
+            <i class="fa-solid fa-search"></i>
+            <input type="text" id="searchInput" placeholder="Search for movies...">
+        </div>
+    </nav>
+
+    <header class="hero" id="heroSection">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="badge">Featured</span>
+            <h1 id="heroTitle">Oppenheimer</h1>
+            <p id="heroDescription">During World War II, Lt. Gen. Leslie Groves Jr. appoints physicist J. Robert Oppenheimer to work on the top-secret Manhattan Project. Oppenheimer and a team of scientists spend years developing and designing the atomic bomb.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" id="heroWatchBtn" data-id="872585" data-type="movie">
+                    <i class="fa-solid fa-play"></i> Watch Now
+                </button>
+                <button class="btn btn-secondary" onclick="window.open('https://www.themoviedb.org/movie/872585', '_blank')">
+                    <i class="fa-solid fa-info-circle"></i> More Info
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="category-section">
+            <h2 class="section-title">Trending Movies</h2>
+            <div class="grid" id="moviesGrid">
+                <!-- Movie cards will be injected here via JS -->
+            </div>
+        </section>
+        
+        <section class="category-section">
+            <h2 class="section-title">Popular TV Shows</h2>
+            <div class="grid" id="tvGrid">
+                <!-- TV cards will be injected here via JS -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Video Modal -->
+    <div class="modal" id="videoModal">
+        <div class="modal-content">
+            <button class="close-btn" id="closeModalBtn"><i class="fa-solid fa-xmark"></i></button>
+            <div class="iframe-container">
+                <iframe id="videoPlayer" allowfullscreen allow="autoplay; fullscreen"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>Made with ❤️ using the <a href="https://www.vidking.net/" target="_blank">Vidking API</a> and <a href="https://www.themoviedb.org/" target="_blank">TMDB</a>.</p>
+        <p class="disclaimer">This website does not host any files on its server. All contents are provided by non-affiliated third parties.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
